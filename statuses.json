@@ -1,0 +1,10 @@
+{
+  "states": [
+    {"slug": "planning",        "stage": "Planning",        "line": "Had a brilliant idea at 2 AM"},
+    {"slug": "in-progress",     "stage": "In Progress",     "line": "Claude is suffering"},
+    {"slug": "code-review",     "stage": "Code Review",     "line": "Looks too ugly"},
+    {"slug": "refactoring",     "stage": "Refactoring",     "line": "Founder changed his mind"},
+    {"slug": "ready-to-launch", "stage": "Ready to Launch", "line": "Almost perfect, one more feature"},
+    {"slug": "production",      "stage": "Production",      "line": "Coming soon. Founder thinks it's still ugly."}
+  ]
+}
