@@ -2,14 +2,23 @@
 
 Joke status badges for my repos. Six stages, from idea to production; each repo's README shows one. The red dot marks the current stage.
 
-| Stage | Badge | Name |
-|---|---|---|
-| 1 | ![Status: Planning, stage 1 of 6. Had a brilliant idea at 2 AM](badges/planning.svg) | `planning` |
-| 2 | ![Status: In Progress, stage 2 of 6. Claude is suffering](badges/in-progress.svg) | `in-progress` |
-| 3 | ![Status: Code Review, stage 3 of 6. Looks too ugly](badges/code-review.svg) | `code-review` |
-| 4 | ![Status: Refactoring, stage 4 of 6. Founder changed his mind](badges/refactoring.svg) | `refactoring` |
-| 5 | ![Status: Ready to Launch, stage 5 of 6. Almost perfect, one more feature](badges/ready-to-launch.svg) | `ready-to-launch` |
-| 6 | ![Status: Production, stage 6 of 6. Coming soon. Founder thinks it's still ugly.](badges/production.svg) | `production` |
+![Status: Planning, stage 1 of 6. Had a brilliant idea at 2 AM](badges/planning.svg)<br>
+`planning`
+
+![Status: In Progress, stage 2 of 6. Claude is suffering](badges/in-progress.svg)<br>
+`in-progress`
+
+![Status: Code Review, stage 3 of 6. Looks too ugly](badges/code-review.svg)<br>
+`code-review`
+
+![Status: Refactoring, stage 4 of 6. Founder changed his mind](badges/refactoring.svg)<br>
+`refactoring`
+
+![Status: Ready to Launch, stage 5 of 6. Almost perfect, one more feature](badges/ready-to-launch.svg)<br>
+`ready-to-launch`
+
+![Status: Production, stage 6 of 6. Coming soon. Founder thinks it's still ugly.](badges/production.svg)<br>
+`production`
 
 ## Usage
 
